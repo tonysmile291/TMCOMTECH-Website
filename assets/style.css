@@ -131,3 +131,8 @@ body { overflow-x: hidden; }
 @media(max-width:360px){.front-layout{grid-template-columns:minmax(0,1fr) 66px}.entry-door{padding:12px 10px}.door-title{font-size:1rem}}
 @media(hover:none){.entry-door:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){.entry-door,.entry-door::after{transition:none!important}}
+
+/* Desktop computer and narrow-phone QA refinements */
+.entry-door{cursor:pointer}.entry-door:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(max-width:720px){.front-layout{align-items:stretch}.door-stack{min-width:0}.entry-door{overflow-wrap:anywhere}.door-pill{letter-spacing:0}.ad-rail{overflow:hidden}.ad-rail-heading{overflow-wrap:anywhere}.ad-disclaimer{overflow-wrap:anywhere}}
+@media(max-width:360px){.front-layout{grid-template-columns:minmax(0,1fr) 62px;gap:7px}.door-detail{font-size:.67rem}.door-sub{font-size:.67rem}.ad-placement small{font-size:.52rem}}
