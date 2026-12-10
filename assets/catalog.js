@@ -48,7 +48,7 @@ const SAMPLE_CATALOG=[{"id":"esp32","title":"ESP32 Development Board","category"
       const b=makeElement('button','catalog-detail-button','View details ↗');b.type='button';b.setAttribute('aria-label','View '+item.title+' details');b.addEventListener('click',()=>showItem(item));
       foot.append(status,b);inner.append(foot);article.append(artwork,inner);grid.append(article);
     });
-    count.textContent=found.length+' of '+data.length+' sample categories shown';empty.hidden=found.length>0;
+    count.textContent=found.length+' of '+data.length+' sample listings shown';empty.hidden=found.length>0;
   }
   query.addEventListener('input',render);sort.addEventListener('change',render);
   root.querySelector('.catalog-reset').addEventListener('click',()=>{query.value='';category='All categories';sort.value='category';render();query.focus();});
