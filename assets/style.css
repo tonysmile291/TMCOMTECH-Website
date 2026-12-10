@@ -92,3 +92,9 @@ body { overflow-x: hidden; }
 .policy-section p:last-child{margin-bottom:0}
 .policy-section strong{color:var(--text)}
 @media(max-width:620px){.policy-content{margin-top:30px}.policy-section{padding:23px 0}}
+
+/* Draft: two-division company positioning */
+.division-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.division-cards .service-card{min-height:285px}
+@media(max-width:1180px){.header-inner{min-height:72px}.menu-toggle{display:block;min-width:46px;min-height:46px;cursor:pointer}#site-nav{display:none;position:absolute;top:100%;left:0;right:0;max-height:75vh;overflow-y:auto;background:#091a2bf7;border-bottom:1px solid var(--line);padding:12px 20px;flex-direction:column;align-items:stretch;gap:0;font-size:1rem}#site-nav.open{display:flex}#site-nav a{display:block;min-height:46px;padding:10px 14px;border-radius:8px}}
+@media(max-width:850px){.division-cards{grid-template-columns:1fr}}
