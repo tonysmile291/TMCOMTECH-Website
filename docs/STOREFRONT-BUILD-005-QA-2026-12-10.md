@@ -31,3 +31,42 @@ Branch: `draft-services-robotics-20261209` (unmerged, not live)
 - Robotics: https://raw.githack.com/tonysmile291/TMCOMTECH-Website/draft-services-robotics-20261209/robotics.html
 
 **Production status:** HOLD for launch; prototype only. No merges, spending, active advertising or supplier affiliations established.
+
+## QA sweep update — December 10, 2026
+
+### Programmatic logic/source checks: 16/16 PASS
+Performed against the GitHub development branch source and catalog data. This is not a full real-browser test suite.
+
+1. ESP32 query resolves to exactly one correct Electronics entry — PASS.
+2. Search is case insensitive for ESP32 — PASS.
+3. Search+Computer Parts excludes ESP32 — PASS.
+4. Empty Electronics query lists twelve entries — PASS.
+5. Empty Robotics query lists nine entries — PASS.
+6. Commercial & Industrial category has two Robotics entries — PASS.
+7. Electronics name A–Z begins Arduino-Compatible Starter Kit — PASS.
+8. Electronics name Z–A begins Solid-State Storage — PASS.
+9. Impossible search yields empty set — PASS.
+10. Pages and modal explicitly disclose preview-only, no checkout — PASS.
+11. Catalog contains no external network or visitor storage calls — PASS (source inspection).
+12. Desktop homepage contains both ad rails — PASS (source inspection).
+13. Phone breakpoint hides left rail, retains right — PASS (CSS inspection).
+14. Both pages use the correct division-specific catalog mount — PASS.
+15. Search and sort controls have explicit labels — PASS (markup inspection).
+16. Product details use native HTML dialog with showModal — PASS (source inspection).
+
+### Hands-on Luna evidence reported by owner
+- Four front-door links, returning home/top and footer navigation: PASS reported.
+- Electronics search, filters, empty-results display, A–Z and Z–A sorting, clear/reset and product detail/back: PASS reported with screenshots.
+- Robotics nine samples, search, A–Z and Z–A selection and details panel: PASS observed/reported with screenshots.
+- Robotics Commercial & Industrial category containing two entries: programmatic source check PASS; explicit category filtering on device not yet witnessed.
+
+### Not yet demonstrated (release HOLD for broader launch)
+- House desktop browser testing of the **new draft** catalog at normal desktop viewport.
+- Browser devtools console errors, links, keyboard Tab/Shift+Tab and Escape on desktop, screen reader, touch target and responsive breakpoint testing across different browsers.
+- External affiliate terms, approved products, accurate pricing, product images, disclosures and outbound referral links.
+- Production deploy, public domain and real payments are not authorized or implemented.
+
+### Small polish completed
+Changed the counter from 'sample categories shown' to 'sample listings shown' in `assets/catalog.js`. Prior third-party preview URLs may cache an old script; hard refresh or use immutable commit revision to confirm the change.
+
+**State:** INTERNAL DEMO PASS for current owner-tested mobile workflows; BROADER RELEASE HOLD. No merge or live-site changes.
