@@ -32,3 +32,20 @@ Adafruit's currently located distributor program requests $500+ orders https://w
 Contact Makeblock, SparkFun, Barnabas, OpenELAB first with personalized, honest introductory requests and the current development preview. Hold signup and legal agreement acceptance until terms reviewed. No need to wait for Elephant Robotics answer to continue prospect research.
 
 Evidence links above are live official web pages as checked December 10, 2026. Public website content and program terms may change. Final acceptance cannot be inferred from a public signup page.
+
+## Outreach execution — December 10, 2026
+Seven individualized introductory affiliate/referral emails SENT (Gmail provider confirmed SENT). These are inquiries only; not affiliate applications, approvals, or contracts.
+
+| Prospect | Sent to | Gmail message ID | Status |
+| --- | --- | --- | --- |
+| Makeblock | service@makeblock.com | 1a261346610431dc | Sent |
+| SparkFun | support@sparkfun.com | 1a261346cc5c2e91 | Sent |
+| Barnabas Robotics | info@barnabasrobotics.com | 1a2613471117e250 | Sent |
+| OpenELAB | info@openelab.com | 1a26134762e3c129 | Sent |
+| ELEGOO | affiliate@elegoo.com | 1a261347cdb416de | Sent |
+| Seeed Studio | affiliate@seeed.cc | 1a261348369fc770 | Sent; address observed in Seeed promotional material, response still unverified |
+| Waveshare | sales@waveshare.com | 1a261348a6778963 | Sent; general sales mailbox, requested routing to affiliate team |
+
+**RobotsUSA:** no email sent. Site hides the sales contact behind email protection; official affiliate application https://www.robotsusa.com/partners/affiliate is available. Do not guess recipient. No applications completed.
+
+**Careful interpretation:** Gmail SENT confirms submission to outbound service, not successful delivery, a read receipt, interest, or acceptance. Monitor replies/bounces before marking contacted companies as delivered. Do not duplicate these initial inquiries.
